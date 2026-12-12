@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Galerie Photos</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .contenu {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .contenu h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .galerie {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .galerie img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .galerie img:hover {
+            transform: scale(1.05);
+        }
+
+        .photo {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .photo p {
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bienvenue dans ma galerie</h1>
+        <p>Découvrez nos plus belles images et souvenirs</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="contenu">
+        <h2>Notre collection de photos</h2>
+        <p>Voici quelques images qui représentent la beauté du monde.</p>
+    </section>
+
+    <section class="galerie">
+
+        <div class="photo">
+            <img src="images/nature.jpg" alt="Paysage naturel">
+            <p>La nature</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/plage.jpg" alt="Belle plage">
+            <p>La plage</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/montagne.jpg" alt="Montagne">
+            <p>Les montagnes</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/ville.jpg" alt="Belle ville">
+            <p>La ville</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/fleurs.jpg" alt="Fleurs colorées">
+            <p>Les fleurs</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/animaux.jpg" alt="Animaux">
+            <p>Les animaux</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ma Galerie Photos - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
